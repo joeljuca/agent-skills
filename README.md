@@ -9,15 +9,15 @@ My highly-opinionated AI skills.
 
 - **code-review**
   ```sh
-  npx skills add joeljuca/skills/code-review
+  npx skills add joeljuca/agent-skills/code-review
   ```
 - **elixir-engineer**
   ```sh
-  npx skills add joeljuca/skills/elixir-engineer
+  npx skills add joeljuca/agent-skills/elixir-engineer
   ```
 - **postgres-engineer**
   ```sh
-  npx skills add joeljuca/skills/postgres-engineer
+  npx skills add joeljuca/agent-skills/postgres-engineer
   ```
 
 ## License
