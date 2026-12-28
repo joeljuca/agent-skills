@@ -15,6 +15,10 @@ My highly-opinionated AI skills.
   ```sh
   npx skills add joeljuca/skills/elixir-engineer
   ```
+- **janet-programming**
+  ```sh
+  npx skills add joeljuca/skills/janet-programming
+  ```
 - **postgres-engineer**
   ```sh
   npx skills add joeljuca/skills/postgres-engineer
